@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: rgb(252, 240, 203);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: solid #eaeaea;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* MAIN CONTENT */
+.login-container {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 590px;
+    padding: 36px;
+    gap: 36px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #f1f1f1;
+}
+
+h2 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+p {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 36px;
+}
+
+.login-group {
+    margin-bottom: 20px;
+}
+
+.login-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #333;
+    font-weight: 500;
+}
+
+.required {
+    color: red;
+}
+
+.login-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.login-group input:focus {
+    border-color: #4CAF50;
+}
+
+.forget-password {
+    text-align: right;
+    margin-bottom: 24px;
+}
+
+.forget-password a {
+    font-size: 14px;
+    font-weight: 490;
+    color: #666;
+    text-decoration: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: px;
+    transition: background 0.2s;
+}
+
+.btn-login {
+    background-color: #4CAF50;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.btn-login:hover {
+    background-color: #45a049;
+}
+
+.btn-register {
+    background-color: #d2efd3;
+    color: #4CAF50;
+}
+
+.btn-register:hover {
+    background-color: #cbe1cb;
+}
+
+.divider {
+    text-align: center;
+    margin: 16px 0px;
+    font-size: 14px;
+    color: #aaa;
+    position: relative;
+}
+
+.btn-google {
+    background-color: rgb(255, 255, 255);
+    color: #333;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.btn-google:hover {
+    background-color: #f9f9f9;
+}
