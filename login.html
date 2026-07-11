@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login Page</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/login.css">
 </head>
 <body>
 
@@ -15,10 +15,8 @@
     </nav>
 
     <div class="login-container">
-
         <h2>Login</h2>
         <p>Enter your account to continue learning</p>
-
         <form>
             <div class="login-group">
                 <label for="email">Email<span class="required">*</span></label>
@@ -27,7 +25,12 @@
 
             <div class="login-group">
                 <label for="password">Password<span class="required">*</span></label>
-                <input type="password" name="password" id="password" required>
+                <div class="password-container">
+                    <input type="password" name="password" id="password" required>
+                    <span class="toggle-password">
+                        <img src="./assets/logo-mata.png" alt="">
+                    </span>
+                </div>
             </div>
 
             <div class="forget-password">
@@ -44,8 +47,6 @@
                 Masuk dengan Google
             </button>
         </form>
-
     </div>
-
 </body>
 </html>

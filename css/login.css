@@ -34,9 +34,11 @@ body {
 
 /* MAIN CONTENT */
 .login-container {
+    justify-content: center;
     background-color: #ffffff;
     width: 90%;
     max-width: 590px;
+    margin-top: 96px;
     padding: 36px;
     gap: 36px;
     border-radius: 8px;
@@ -85,6 +87,30 @@ p {
 
 .login-group input:focus {
     border-color: #4CAF50;
+}
+
+.password-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-container input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    cursor: pointer;
+    font-size: 18px;
+    user-select: none;
+    transition: opacity 0.2s;
+}
+
+.toggle-password:hover {
+    opacity: 0.7;
 }
 
 .forget-password {
